@@ -1,0 +1,7 @@
+﻿{
+  "name": "ruang-tenang-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chatbot AI untuk membantu refleksi, fokus, dan rencana harian.",
+  "scripts": { "start": "node server.js" }
+}

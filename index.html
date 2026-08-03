@@ -1,0 +1,24 @@
+﻿<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nara — Ruang untuk berpikir jernih</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><strong>Nara</strong><span>AI untuk hari yang lebih ringan</span></div></div>
+      <div class="profile-card"><div class="avatar">NA</div><div><span class="eyebrow">MODE PERSONAL</span><strong id="profileName">Pengguna</strong><p id="profileMood">Belum check-in hari ini</p></div><button id="editProfile" aria-label="Edit profil">✎</button></div>
+      <div class="nav-label">RUANG AKTIVITAS</div>
+      <button class="nav-item active" data-prompt="Aku ingin check-in tentang hariku."><span>◒</span> Check-in harian</button>
+      <button class="nav-item" data-prompt="Bantu aku membuat rencana fokus untuk hari ini."><span>◷</span> Fokus 25 menit</button>
+      <button class="nav-item" data-prompt="Aku butuh jeda singkat untuk menenangkan pikiran."><span>⌁</span> Reset singkat</button>
+      <div class="sidebar-foot"><div class="status-dot"></div><span>Mode aman aktif</span><button id="clearChat">Bersihkan</button></div>
+    </aside>
+    <section class="chat-panel">
+      <header class="chat-header"><div><span class="eyebrow">RUANG TENANG / 01</span><h1>Ngobrol tanpa menghakimi.</h1><p>Nara membantu merapikan pikiran, bukan menggantikan keputusanmu.</p></div><div class="header-badge">AI companion <span>•</span></div></header>
+      <div id="messages" class="messages"></div>
+      <div class="suggestions"><span>Coba mulai dari</span><button data-prompt="Aku merasa agak kewalahan hari ini.">Aku agak kewalahan</button><button data-prompt="Tolong bantu susun prioritas dari tugasku.">Susun prioritas</button><button data-prompt="Beri aku latihan napas 1 menit.">Latihan 1 menit</button></div>
+      <form id="chatForm" class="composer"><textarea id="input" rows="1" placeholder="Ceritakan apa yang ada di pikiranmu..." autocomplete="off"></textarea><button aria-label="Kirim pesan">↑</button><div class="composer-note">Nara bisa keliru. Untuk kondisi darurat, hubungi bantuan profesional.</div></form>
+    </section>
+  </main>
+  <dialog id="profileDialog"><form method="dialog" id="profileForm"><div class="dialog-head"><h2>Sesuaikan ruangmu</h2><button value="cancel">×</button></div><label>Namamu<input id="nameInput" maxlength="32" placeholder="Contoh: Dita"></label><label>Energi hari ini<select id="moodInput"><option value="">Pilih suasana</option><option>Tenang</option><option>Agak lelah</option><option>Penuh semangat</option><option>Butuh ruang</option></select></label><button class="save" value="default">Simpan profil</button></form></dialog>
+  <script src="app.js"></script>
+</body></html>
